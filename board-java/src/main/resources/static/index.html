@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Board — Java Kanban</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>Board — Kanban (Java)</h1>
+    <p>RESTful API com Spring Boot — Estilo Eldryn</p>
+    <form id="new-task">
+      <input id="title" placeholder="Título" required>
+      <input id="desc" placeholder="Descrição">
+      <button type="submit">Adicionar</button>
+    </form>
+  </header>
+  <main id="columns">
+    <section><h2>A Fazer</h2><div id="todo" class="list"></div></section>
+    <section><h2>Fazendo</h2><div id="doing" class="list"></div></section>
+    <section><h2>Feito</h2><div id="done" class="list"></div></section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
